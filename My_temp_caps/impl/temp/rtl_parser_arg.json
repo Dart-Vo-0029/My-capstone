@@ -1,0 +1,57 @@
+{
+ "Device" : "GW1NSR-4C",
+ "Files" : [
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/dvi_tx/dvi_tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/gowin_pllvr/GW_PLLVR.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/gowin_pllvr/TMDS_PLLVR.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/hyperram_memory_interface/hyperram_memory_interface.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/ov2640/I2C_Interface.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/ov2640/OV2640_Controller.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/ov2640/OV2640_Registers.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/syn_code/syn_gen.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/testpattern.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/video_frame_buffer/video_frame_buffer.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/src/video_top.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "E:/Hais_files/hk_251/Do_an_2/Lab/tang-nano-4K/dk_video_HD/impl/temp/rtl_parser.result",
+ "Top" : "video_top",
+ "VerilogStd" : "sysv",
+ "VhdlStd" : "vhdl_93"
+}

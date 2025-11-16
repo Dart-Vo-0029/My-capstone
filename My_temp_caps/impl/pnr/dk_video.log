@@ -1,0 +1,33 @@
+Reading netlist file: "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\gwsynthesis\dk_video.vg"
+Parsing netlist file "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\gwsynthesis\dk_video.vg" completed
+Processing netlist completed
+Reading constraint file: "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\src\dk_video.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1132) :  'PIXCLK' was determined to be a clock but was not created.
+WARN  (TA1132) :  'PIXCLK565' was determined to be a clock but was not created.
+WARN  (TA1132) :  'HyperRAM_Memory_Interface_Top_inst/u_hpram_top/clkdiv/CLKOUT.default_gen_clk' was determined to be a clock but was not created.
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+WARN  (PR1014) : Generic routing resource will be used to clock signal 'I_clk_d' by the specified constraint. And then it may lead to the excessive delay or skew
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\pnr\dk_video.power.html" completed
+Generate file "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\pnr\dk_video.pin.html" completed
+Generate file "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\pnr\dk_video.rpt.html" completed
+Generate file "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\pnr\dk_video.rpt.txt" completed
+Generate file "E:\Hais_files\hk_251\Do_an_2\Lab\tang-nano-4K\dk_video_HD\impl\pnr\dk_video.tr.html" completed
+Mon Nov 17 00:24:13 2025
+
